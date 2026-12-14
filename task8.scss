@@ -1,0 +1,41 @@
+$primary-color: #2e7d32;
+$bg-color: #e8f5e9;
+
+body {
+    background-color: $bg-color;
+    font-family: Arial;
+
+    h1 {
+        color: $primary-color;
+        text-align: center;
+    }
+
+    button {
+        background-color: $primary-color;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+
+        &:hover {
+            background-color: darkgreen;
+        }
+    }
+
+    .card {
+        background: white;
+        border-left: 5px solid $primary-color;
+        margin: 10px auto;
+        padding: 15px;
+        width: 60%;
+        border-radius: 8px;
+
+        h3 {
+            color: $primary-color;
+        }
+
+        p {
+            color: #333;
+        }
+    }
+}
